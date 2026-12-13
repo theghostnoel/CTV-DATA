@@ -1,0 +1,6 @@
+{
+  "name": "CTV DATA NGUYÊN",
+  "description": "Hệ thống quản lý cộng tác viên và phân phối dữ liệu khách hàng 1-1 tích hợp Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
